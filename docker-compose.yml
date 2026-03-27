@@ -1,0 +1,10 @@
+version: "3.9"
+services:
+  clawidity:
+    build: .
+    container_name: clawidity-agent
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./logs:/app/logs

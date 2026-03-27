@@ -1,0 +1,27 @@
+{
+  "name": "clawidity-agent",
+  "version": "1.0.0",
+  "description": "Clawidity AI Agent - BagsApp token manager with auto buyback & burn and X (Twitter) presence",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "claim": "node src/claimFees.js",
+    "buyback": "node src/buybackBurn.js",
+    "tweet": "node src/twitterBot.js"
+  },
+  "dependencies": {
+    "ethers": "^6.9.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "node-cron": "^3.0.3",
+    "twitter-api-v2": "^1.17.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
