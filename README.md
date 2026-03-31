@@ -1,14 +1,14 @@
-# 🤖 BagsBot
+# 🤖 Burn Agent
 
 **Automated Buyback & Burn Bot for Bags.fm**
 
-BagsBot is an automated bot built for the Bags.fm ecosystem that continuously claims protocol fees, executes buybacks, and burns tokens — creating sustainable value and reducing circulating supply over time.
+Burn Agent is an automated bot built for the Bags.fm ecosystem that continuously claims protocol fees, executes buybacks, and burns tokens — creating sustainable value and reducing circulating supply over time.
 
 ---
 
 ## 🚀 Overview
 
-BagsBot is designed to bring real utility and consistency to token ecosystems by automating three core actions:
+Burn Agent is designed to bring real utility and consistency to token ecosystems by automating three core actions:
 
 * 💰 **Fee Claiming** — Collects accumulated platform fees
 * 🔄 **Buybacks** — Uses claimed fees to purchase tokens from the market
@@ -22,7 +22,7 @@ This cycle repeats automatically, reinforcing long-term token value.
 
 1. **Monitor Fees**
 
-   * BagsBot continuously monitors available claimable fees
+   * Burn Agent continuously monitors available claimable fees
 
 2. **Claim Rewards**
 
@@ -54,7 +54,7 @@ This cycle repeats automatically, reinforcing long-term token value.
 
 ## 🛠️ Use Case
 
-BagsBot is ideal for:
+Burn Bot is ideal for:
 
 * Token projects looking to add real utility
 * Communities aiming to reduce supply over time
@@ -99,7 +99,7 @@ Users can track:
 
 ## 📣 Conclusion
 
-BagsBot brings a simple but powerful mechanism to the Bags.fm ecosystem:
+Burn Agent brings a simple but powerful mechanism to the Bags.fm ecosystem:
 
 > **Claim → Buy → Burn → Repeat**
 
@@ -109,7 +109,7 @@ A fully automated loop designed to reward holders and strengthen token economics
 
 ## 🏷️ Name
 
-**BagsBot** — The engine behind sustainable token growth on Bags.fm.
+**BurnAgent** — The engine behind sustainable token growth on Bags.fm.
 
 ---
 
